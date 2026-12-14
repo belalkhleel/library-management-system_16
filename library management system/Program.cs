@@ -1,4 +1,6 @@
-﻿namespace library_management_system
+﻿using library_management_system.models.Person;
+
+namespace library_management_system
 {
     internal class Program
     {
@@ -15,8 +17,13 @@
             Console.WriteLine("You selected option: " + choice);
             if (choice == 1)
             {
-                Console.WriteLine("Login selected.");
-                // Call login function here
+                Console.WriteLine("Enter email:");
+                string email = Console.ReadLine();
+                Console.WriteLine("Enter password:");
+                string password = Console.ReadLine();
+
+                Person member = new Member("1", "John Doe", email, password);
+
             }
             else if (choice == 2)
             {

@@ -1,0 +1,46 @@
+{
+  "persons": [
+    {
+      "id": "ADM001",
+      "name": "Ahmad Khalil",
+      "email": "ahmad.admin@library.com",
+      "password": "Admin@123",
+      "role": 0
+    },
+    {
+      "id": "MEM001",
+      "name": "Bilal Hassan",
+      "email": "bilal@example.com",
+      "password": "Member@123",
+      "role": 1
+    },
+    {
+      "id": "MEM002",
+      "name": "Omar Ahmad",
+      "email": "omar@example.com",
+      "password": "Member@123",
+      "role": 1
+    },
+    {
+      "id": "MEM003",
+      "name": "Sara Khaled",
+      "email": "sara@example.com",
+      "password": "Member@123",
+      "role": 1
+    },
+    {
+      "id": "MEM004",
+      "name": "Mohammad Saleh",
+      "email": "mohammad@example.com",
+      "password": "Member@123",
+      "role": 1
+    },
+    {
+      "id": "MEM005",
+      "name": "Lina Samir",
+      "email": "lina@example.com",
+      "password": "Member@123",
+      "role": 1
+    }
+  ]
+}

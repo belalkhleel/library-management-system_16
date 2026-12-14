@@ -27,6 +27,22 @@ namespace library_management_system.models.Person
         }
 
 
+ 
+        public void registerNewMember(String name, String email, String password)
+        {
+            this.Name = name;
+            this.Email = email;
+            this.Password = password;
+            this.Role = RolePerson.Member;
+            Console.WriteLine("Registration successful.");
+            
+            // Call member dashboard function here
+        }
+
+
+
+
+
 
     }
 }
